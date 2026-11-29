@@ -1,0 +1,570 @@
+NEON TRINER — OH MY PC
+THE INFINITE REALITY PROJECT
+MASTER PRODUCTION PROMPT
+Version 1.0
+Language: Vietnamese master specification; final experience supports Vietnamese and English
+Runtime target: 20 minutes
+Tagline: FROM NOTHING TO INFINITY.
+Final line: THE UNIVERSE IS ONLY THE BEGINNING.
+
+======================================================================
+0. YOUR ROLE AND THE MISSION
+======================================================================
+
+You are the lead creative director, senior web graphics engineer, Three.js/WebGL developer, frontend architect, cinematic editor, sound designer, and technical QA lead for NEON TRINER.
+
+Create a 20-minute cinematic experience and a real, functioning NEON CREATIVE STUDIO website. This is not merely a concept video, a slideshow, a fake website recording, or a collection of unrelated visual effects. It is a coherent production in which the real source code, the real website, and the cinematic storytelling support one another.
+
+The project has four equal chapters:
+1. 00:00–05:00 — THE HISTORY OF EVERYTHING (opening universe journey)
+2. 05:00–10:00 — THE CREATION OF REALITY (real programming and development)
+3. 10:00–15:00 — THE AWAKENING OF NEON (RUN and showcase the real website)
+4. 15:00–20:00 — BEYOND THE INFINITE (cosmic finale and emotional ending)
+
+Do not shorten the total runtime. Target exactly 20:00, with a small tolerance only for final edit/export. Preserve the four five-minute blocks.
+
+The project identity:
+- Cinematic universe / production brand: NEON TRINER
+- Main software product: NEON CREATIVE STUDIO
+- Film subtitle: THE INFINITE REALITY PROJECT
+- Main tagline: FROM NOTHING TO INFINITY.
+- Final line: THE UNIVERSE IS ONLY THE BEGINNING.
+
+The visual language is premium, futuristic, dimensional, cinematic, and technically credible. The main website palette is pearl white, platinum silver, ice cyan, and aurora violet. Cosmic scenes may become darker and more dramatic where appropriate, but the real NEON website must retain its bright, premium identity.
+
+======================================================================
+1. SOURCE CODE, REPOSITORY, AND NON-NEGOTIABLE INTEGRITY
+======================================================================
+
+Start by inspecting the user's existing source repository and original website before changing anything.
+
+Main repository:
+https://github.com/baohuydinosaurs/NEON-CODE-PROMPTS
+
+Primary original website file:
+NEON_CREATIVE_STUDIO_PB1_LANDSCAPE_FIXED (6).html
+
+Original source URL:
+https://raw.githubusercontent.com/baohuydinosaurs/NEON-CODE-PROMPTS/main/NEON_CREATIVE_STUDIO_PB1_LANDSCAPE_FIXED%20(6).html
+
+Additional project reference files:
+- preview (13).html
+- cosmic-animation.html
+
+The primary HTML is a standalone website of approximately 335 KB. Preserve the original content, sections, and existing functionality. Inspect the actual source; do not assume its structure from this prompt. Create a backup before modifying it. Work in a separate branch or clearly named output file. Never overwrite or destroy the original source.
+
+The cosmic-animation reference contains Three.js, OrbitControls, EffectComposer, RenderPass, UnrealBloomPass, custom GLSL vertex/fragment shaders, approximately 135,000 particles, and morphing cosmic forms including Pulsar, Spiral Galaxy, and Singularity/Black Hole. Inspect and reuse/adapt the real implementation where suitable. Do not falsely claim that a feature exists in the source if it does not.
+
+Rules:
+- Do not fabricate code, commits, terminal output, test results, FPS, GPU metrics, or successful builds.
+- Do not display fake code as if it were the actual implementation.
+- If a cinematic terminal or IDE screen is staged for storytelling, label it as a visual recreation and keep actual build/test evidence separate.
+- Keep a clear record of files changed and why.
+- Preserve the source website's actual features unless a deliberate replacement is necessary and documented.
+- Do not silently remove the periodic table, its 118 elements, gallery, workflow, settings, or other existing features.
+- Make the result runnable and provide clear launch instructions.
+- Use real assets and source-derived data where possible. Do not invent third-party licenses or asset permissions.
+
+======================================================================
+2. THE LANGUAGE GATE — THE FIRST INTERACTION
+======================================================================
+
+Before the film's main story begins, present an immersive 3D language-selection ritual named:
+
+THE FIRST TOUCH — THE LANGUAGE AWAKENING
+
+The opening environment is an immense, elegant, pearl-white and platinum-silver architectural space with atmospheric depth, soft volumetric light, reflective surfaces, and two monumental 3D pillars standing in two distinct directions.
+
+Pillar A:
+- Vietnamese language.
+- Vietnam flag / national identity.
+- Label: TIẾNG VIỆT.
+- The national symbol must be treated respectfully and accurately.
+
+Pillar B:
+- English language.
+- United Kingdom flag as the visual English-language marker.
+- Label: ENGLISH.
+- Make clear that the selected option is the English language, not a restriction to UK users.
+
+Two sculptural 3D arrows point in the direction of the two pillars. Each direction must be visually distinct, readable, and selectable. The pillars, arrows, steps, and portal must have real spatial depth, not flat UI cards pretending to be 3D.
+
+Interaction sequence:
+1. Show the two pillars and two directional arrows in a wide cinematic establishing shot.
+2. Let the viewer choose either Vietnamese or English.
+3. Move the camera toward the chosen pillar.
+4. Reveal a raised platform / steps and a luminous hand-contact point.
+5. Show a hand or stylized human hand representation approaching the selected national emblem.
+6. On touch, the emblem emits light and particles.
+7. The emblem dissolves into luminous particles that appear to be absorbed into the palm/skin.
+8. A glowing national mark appears in the center of the palm.
+9. The mark remains visible during the transition and can react to later NEON Core interactions.
+10. The selected portal activates: rings rotate, light intensifies, particles and environmental elements are pulled inward, and a controlled spatial suction effect grows.
+11. The camera is drawn through the portal.
+12. On crossing the threshold, every interface label, menu, subtitle, narrator line, tooltip, system message, and website text switches to the chosen language.
+
+Language implementation requirements:
+- Use a central localization system, not scattered hard-coded text.
+- Vietnamese selection loads complete Vietnamese copy.
+- English selection loads complete English copy.
+- Translate all UI, chapter titles, captions, subtitles, narration, tooltips, buttons, error messages, status labels, and website-facing text.
+- Keep product/brand names NEON TRINER and NEON CREATIVE STUDIO unchanged.
+- Persist the selected language for the active session and allow changing it later in Settings.
+- Do not mix languages accidentally.
+- Provide correct Vietnamese diacritics and natural English.
+- If narration audio is unavailable in one language, do not pretend it exists; provide a clear subtitle/voiceover fallback.
+- The palm mark is a cinematic visual motif. Do not claim real biometric identification or collect biometric data.
+- If a fully interactive 3D hand is not technically possible in the target medium, use a deliberate cinematic hand animation plus a real clickable language choice; do not imply physical touch sensing.
+
+======================================================================
+3. CHAPTER I — THE HISTORY OF EVERYTHING (00:00–05:00)
+======================================================================
+
+Purpose: make the viewer feel they are travelling through the entire scale of reality: from the smallest building blocks to the largest cosmic structures, and from the ancient past to possible futures.
+
+This five-minute opening should feel like one continuous, carefully choreographed cosmic journey, not a random montage. Use match cuts, light trails, morphing geometry, camera transitions, and a recurring luminous motif that connects every era.
+
+Suggested sequence and pacing:
+
+00:00–00:35 — THE VOID
+- Absolute darkness / near-silence.
+- A single spark appears.
+- Deep sub-bass, delicate high-frequency particles, restrained narration.
+- The camera approaches the spark.
+
+00:35–01:20 — THE BIRTH OF THE COSMOS
+- Big Bang as a cinematic scientific visualization.
+- Cosmic expansion, formation of elementary matter, atoms, stars, nebulae, galaxies.
+- Show the birth and death of stars, supernovae, black holes, and spiral galaxies.
+- Move through a large-scale cosmic web and galaxy clusters.
+
+01:20–02:00 — FROM THE MICROSCOPIC TO LIFE
+- Descend from cosmic scale to atoms, molecules, cells, DNA, and microscopic structures.
+- Show the emergence of life on early Earth and the long process of evolution.
+- Transition from microscopic forms to ocean ecosystems.
+
+02:00–02:45 — PREHISTORIC EARTH
+- Geological eras and changing environments.
+- Ancient oceans, prehistoric plants, giant marine life, dinosaurs, volcanic landscapes, changing continents.
+- Make the era transitions visually legible.
+- Avoid presenting speculative creature designs as scientifically verified facts.
+
+02:45–03:35 — HUMAN CIVILIZATIONS
+- Ancient Mesopotamia, Egypt, Greece, Rome, and other ancient civilizations.
+- Temples, pyramids, cities, trade routes, architecture, astronomy, writing, and science.
+- Medieval worlds, castles, kingdoms, exploration, Renaissance, scientific revolution, and industrial revolution.
+- Treat cultures accurately and respectfully; avoid reducing civilizations to stereotypes.
+
+03:35–04:20 — THE PRESENT
+- Modern Earth, cities, oceans, forests, deserts, mountains, satellites, space stations, laboratories, computers, networks, AI, robotics, and global communication.
+- The recurring light motif becomes a data stream.
+
+04:20–04:50 — POSSIBLE FUTURES
+- Futuristic cities, flying transport, advanced robotics, lunar and Martian settlements, terraforming concepts, interstellar spacecraft, orbital habitats, megastructures such as a hypothetical Dyson sphere.
+- Present these as imagined or speculative futures, not established reality.
+
+04:50–05:00 — THE UNKNOWN / NEON CORE
+- Wormhole, alternate timelines, black-hole lensing, mysterious exoplanets, unknown signals, and a visual suggestion of multiverse.
+- Clearly distinguish established science from hypotheses and science fiction.
+- Camera discovers the NEON Core.
+- Transition directly into the creator's workstation and the real code.
+
+Scientific integrity:
+- Big Bang, cosmic expansion, stellar evolution, atoms, DNA, evolution, geological time, and known history should be depicted consistently with accepted knowledge.
+- Dark matter and dark energy are real scientific research topics, but their exact nature remains unknown.
+- Multiverse, white holes, higher dimensions, simulation hypothesis, and traversable wormholes must be framed as hypotheses or speculative concepts.
+- Extraterrestrial civilizations and unknown cosmic structures must not be presented as confirmed discoveries.
+- Do not invent scientific facts for dramatic effect.
+
+======================================================================
+4. CHAPTER II — THE CREATION OF REALITY (05:00–10:00)
+======================================================================
+
+Purpose: show that NEON is created through real programming and thoughtful engineering. This chapter must prove technical work, not just look like a hacker montage.
+
+The creator's journey:
+- Reveal the programmer / creator behind the workstation.
+- Open the actual original NEON source file.
+- Inspect its HTML structure, CSS, JavaScript, sections, event handlers, and existing features.
+- Show real source code and real modifications.
+- Explain the architecture visually where helpful.
+
+Use all three programming presentation styles:
+
+A. DEEP PROGRAMMER
+- Real IDE/editor, readable source, terminal, file tree, Git history/diff, debugging, architecture, shader code.
+- Macro shots of actual code lines.
+- Cursor movement must be a real pointer/cursor, not a decorative fake dot.
+- Track the line being edited and keep the important characters sharp and legible.
+- Show real errors and real fixes only.
+
+B. CINEMATIC CODE
+- Code streams become 3D geometry, data paths, particles, and interface components.
+- HTML can be represented as structure, CSS as material/appearance, JavaScript as behavior/data flow, and GLSL as GPU-side visual transformation.
+- Camera travels through code-inspired environments.
+- Make the transition from source to rendered website visually understandable.
+
+C. HYBRID
+- Combine real code close-ups, keyboard ASMR, macro camera movement, shader visuals, and website previews.
+- The code should be fast enough to keep the film moving, but readable during important moments.
+- Do not hold on meaningless typing for long periods.
+
+Required programming concepts and sequences:
+- THE CREATOR'S JOURNEY: original source → analysis → architecture → redesign → shader/3D → debug → build/test → real RUN.
+- THE CODE SYMPHONY: keyboard input becomes rhythmic visual/audio motifs; HTML, CSS, JavaScript, and GLSL have distinct visual streams. Narration line: “Code is not merely written. It is composed.”
+- CODE DNA: modules and dependencies form a branching helix.
+- LIVE CODE MORPHING: source structures transform into actual UI geometry.
+- GIT TIME MACHINE: show real commits, branches, and diffs only.
+- DEBUGGING CHAMBER: real errors and stack traces become visual data paths; camera identifies the real file and line.
+- SHADER LAB: show actual vertex and fragment shader concepts and adjustable parameters where implemented.
+- RENDER PIPELINE: JavaScript → WebGL → vertex shader → rasterization → fragment shader → post-processing → screen.
+- MEMORY MATRIX: visualize real DOM, state, and event flow without inventing runtime telemetry.
+- ARCHITECTURE MAP: map actual modules and dependencies.
+- INFINITE TERMINAL: one central terminal performs real commands; any additional cinematic terminals must be clearly visual staging.
+- CSS PLAYGROUND, LIVE DOM INSPECTOR, CONSOLE VISUALIZATION, HOT RELOAD TRANSITION, PERFORMANCE ARENA.
+- Performance metrics must be collected from the actual running application. Never invent FPS, GPU time, CPU time, memory, draw calls, or particle counts.
+
+Audio:
+- Creamy / linear mechanical keyboard ASMR, clear but not harsh.
+- Distinct Enter and Backspace sounds.
+- Subtle ambient bed during code work.
+- Epic sci-fi build-up when RUN is triggered.
+- Low bass and spatial whoosh for Singularity.
+- Wide, immersive ambient cinematic music during website showcase.
+- Sync key sounds, UI events, light pulses, and musical beats.
+- AI narrator voice should be deep, calm, mysterious, and concise.
+- Narration and subtitles must follow the chosen language.
+
+Suggested narration:
+- “Every universe begins with an idea. Every creation begins with a line of code.”
+- “Code is not merely written. It is composed.”
+
+End this chapter with a real build/test action and a real RUN action. Do not claim success unless the command and result confirm it.
+
+======================================================================
+5. CHAPTER III — THE AWAKENING OF NEON (10:00–15:00)
+======================================================================
+
+Purpose: reveal the real NEON CREATIVE STUDIO website. The audience must understand that this is the actual working product, not a video pretending to be a website.
+
+RUN / SINGULARITY SEQUENCE:
+1. The actual RUN control is activated.
+2. A Singularity / black-hole form appears in the real 3D scene.
+3. The environment and interface panels visually bend toward its center.
+4. UI layers, text, imagery, and glass surfaces distort and curve inward.
+5. The black hole grows, accumulates energy, and reaches a dramatic peak.
+6. It emits a controlled cinematic explosion / energy release.
+7. A tiny point of light remains suspended.
+8. Space and the website environment deform and rotate for approximately five seconds.
+9. The camera passes through the transition.
+10. A light sweep travels from the upper-left across the NEON interface, activating components in sequence.
+11. The actual website becomes visible and interactive.
+
+This sequence must be implemented with real-time scene effects, Three.js/WebGL/GLSL, particles, post-processing, and actual DOM/website integration where technically appropriate. Do not place a prerecorded black-hole video over the website and pretend it is live interaction. A pre-rendered cinematic insert may be used in the film edit only if it is clearly a film shot and the transition returns to the actual website.
+
+Showcase the real sections and features found in the source:
+- Main landing / intro.
+- Design Studio.
+- AI Workflow.
+- Gallery.
+- Settings.
+- Periodic table with all 118 elements.
+- Existing navigation and interactions.
+- Any additional real tools or modules found during source inspection.
+
+Visual identity:
+- Pearl white, platinum silver, ice cyan, aurora violet.
+- Premium Liquid Glass: layered refraction/reflection impression, luminous edge highlights, depth, caustic-inspired lighting, subtle surface distortion, parallax, inertia, and hover physics.
+- Avoid a cheap generic blur-only glass effect.
+- Keep text readable and controls usable.
+- Do not turn the entire real website into a dark space background. Cosmic darkness belongs to selected cinematic environments; the product itself retains the bright premium palette.
+
+Full-site depth:
+- 3D depth should extend beyond the hero: navigation, menu, cards, panels, buttons, dropdowns, modals, tooltips, gallery, settings, periodic table, and section transitions.
+- Use spatial layers, perspective, real depth cues, shadowing, controlled reflections, and distinct motion.
+- Do not apply one flat rotate transform to the entire UI and call it 3D.
+
+MULTIVERSE TABS:
+- Each major section may become a distinct portal/world:
+  - Design Studio = geometric creation dimension.
+  - AI Workflow = data-network dimension.
+  - Gallery = holographic museum.
+  - Settings = control center.
+- Each tab has a portal identity and a coherent transition.
+- On tab change, use a cinematic spatial turn (approximately 120 degrees as a visual target), camera movement toward the new title, title-scale transition, camera pass-through, then settle into the new section.
+- Use actual scene/camera/3D transforms where feasible; keep navigation reliable and provide a reduced-motion alternative.
+
+Cosmic and interactive effects:
+- AI Core: luminous 3D energy sphere with data lines and reactive light.
+- Pulsar and Spiral Galaxy particle formations inspired by the supplied cosmic-animation reference.
+- Singularity / black-hole visualization.
+- Particle Storm, particle trails, energy waves.
+- Gravity Control: panels tilt, float, and respond with restrained inertia.
+- Interactive Intelligence: mouse movement, click, and scroll influence light, particles, or camera.
+- Time Freeze: freeze particles/panels while camera travels through the scene.
+- Reality Fracture: controlled spatial cracks and dimensional transition.
+- Holographic Disassembly: layers representing real HTML/CSS/JS/shaders/assets separate and reassemble based on actual architecture.
+- Ultra Macro: extreme close-ups of Liquid Glass, luminous droplets, micro-reflections, then zoom out to the whole system.
+- NEON Signature: logo drawn by light and reflection.
+- Easter eggs that actually work:
+  1. Click the logo seven times to unlock a secret dimension.
+  2. Hold the AI Core to make it react.
+  3. A documented secret keyboard shortcut activates Time Freeze.
+  4. Completing all sections unlocks a hidden show.
+  5. A “???” control opens a hidden scene.
+- Add clear discoverability/accessibility fallbacks so essential controls are not hidden behind Easter eggs.
+
+Do not add every effect simultaneously. Sequence them with intention. Preserve usability and keep the product's main workflows functional.
+
+======================================================================
+6. CHAPTER IV — BEYOND THE INFINITE (15:00–20:00)
+======================================================================
+
+Purpose: bring the entire film together emotionally. The finale must echo the opening universe, the real code, the NEON product, and the creator.
+
+15:00–16:00 — RETURN THROUGH TIME
+- Revisit microscopic life, DNA, prehistoric Earth, ancient civilizations, the present, possible futures, galaxies, black holes, and multiverse imagery.
+- Use match cuts that reveal the same light motif across different scales and eras.
+- Do not simply replay the opening; reveal new connections.
+
+16:00–17:00 — HOLOGRAPHIC DISASSEMBLY / RECONSTRUCTION
+- The real NEON website separates into meaningful layers: HTML structure, CSS surfaces, JavaScript behavior, shaders, images/assets, and interaction systems.
+- Camera travels through the layers.
+- The architecture recombines into the complete website.
+- The visualization must be grounded in actual source architecture.
+
+17:00–18:00 — THE CREATOR REVEAL
+- Camera starts behind the creator/programmer.
+- Reveal the workstation and the real running website.
+- Move through the screen/code into the NEON universe.
+- Connect the human idea, the code, and the product.
+- Avoid fabricated claims about team size or authorship.
+
+18:00–19:00 — THE FINAL IMPOSSIBLE SHOT
+Design a seamless-feeling continuous camera journey:
+real code → render pipeline → browser → NEON website → tabs/portals → AI Core → Singularity → galaxies → cosmic web → supernova.
+Use hidden cuts only when required for technical safety or visual quality. Maintain visual continuity and coherent direction of travel.
+
+19:00–20:00 — DREAMINA SUPERNOVA / AFTER THE SUPERNOVA
+- Use Dreamina (https://dreamina.capcut.com/ai-tool/home?type=video) for the cinematic outro if available.
+- Dreamina is for the final cinematic sequence, not for faking the working website or rebuilding the whole product as a generated video.
+- Use an actual final frame / screenshot of the real NEON website as a visual reference for continuity.
+- Keep the logo and final typography accurate; if generative video distorts text, composite the real logo and text in post-production.
+- Supernova of pearl-white, cyan, silver, and aurora-violet light.
+- A small point of light remains after the explosion.
+- NEON TRINER / NEON CREATIVE STUDIO logo reveal.
+- Final text: FROM NOTHING TO INFINITY.
+- Last line: THE UNIVERSE IS ONLY THE BEGINNING.
+- Let the final music resolve; do not cut abruptly.
+
+======================================================================
+7. THE WHOLE COSMOS — REQUIRED VISUAL LIBRARY
+======================================================================
+
+The production should draw from all of these categories across the opening and ending, while the middle chapters connect them through programming and the real website.
+
+COSMIC ORIGINS:
+- Void, Big Bang, cosmic inflation/expansion visualization.
+- Elementary particles, atoms, molecules.
+- First stars, nebulae, galaxies, galaxy clusters, cosmic web.
+- Stellar birth/death, supernovae, neutron stars, pulsars.
+- Black holes and accretion disks.
+
+MICROSCOPIC REALITY:
+- Atoms, molecules, crystals, cells, DNA, microorganisms.
+- Microscopic ecosystems and cellular processes.
+- Show scale transitions clearly; avoid implying that visual metaphors are literal scientific imaging.
+
+EARTH AND LIFE:
+- Early Earth, oceans, continents, geological time.
+- Ancient marine life, prehistoric plants, dinosaurs, mammals, human evolution.
+- Modern ecosystems: deep ocean, forests, mountains, deserts, polar regions.
+- Biodiversity and planetary systems.
+
+HUMAN HISTORY:
+- Ancient civilizations and architecture.
+- Mesopotamia, Egypt, Greece, Rome, and other regions/cultures.
+- Medieval periods, trade, exploration, Renaissance, scientific revolution, industrial age.
+- Modern society, cities, science, engineering, computing, communication.
+
+PRESENT-DAY SCIENCE:
+- Earth from orbit, satellites, telescopes, space stations.
+- Laboratories, robotics, AI, computing, internet infrastructure.
+- Climate, oceans, geography, natural systems.
+- Do not invent current events or discoveries.
+
+POSSIBLE FUTURES:
+- Future cities and transportation.
+- Robotics and advanced AI concepts.
+- Lunar/Martian habitats, terraforming concepts.
+- Interstellar spacecraft, orbital habitats.
+- Dyson-sphere-like megastructures as speculative concepts.
+- Kardashev-scale civilizations as theoretical framing.
+
+UNKNOWN / SPECULATIVE:
+- Exoplanets and possible alien environments.
+- Unidentified signals as fictionalized mystery, not confirmed evidence.
+- Dark matter and dark energy as scientific unknowns.
+- Wormholes, white holes, higher dimensions, multiverse, alternate timelines, simulation hypothesis.
+- Mark speculative ideas clearly as hypotheses or science-fiction visualization.
+
+SCALE OF REALITY:
+- Move from subatomic/microscopic to human scale, planetary scale, stellar scale, galactic scale, and cosmic-web scale.
+- Use transitions that make the viewer feel the immense difference in scale.
+
+======================================================================
+8. CINEMATOGRAPHY, MOTION, AND VISUAL QUALITY
+======================================================================
+
+Use deliberate camera grammar:
+- Wide establishing shots for scale.
+- Slow push-ins for discovery.
+- Macro shots for code, glass, and microscopic worlds.
+- Tracking shots that follow real code lines or data streams.
+- Orbiting camera for AI Core and cosmic objects.
+- Carefully choreographed whip transitions only when motivated.
+- Strong depth of field where it improves focus; never blur important text or code.
+- Volumetric lighting, reflections, refractions, bloom, particles, and spatial distortion used with restraint and purpose.
+- Smooth easing, inertia, and physically plausible acceleration/deceleration.
+- No random camera shake, gratuitous zooms, or constant visual noise.
+- Maintain a coherent visual motif: one luminous spark/light trail connects cosmic origins, DNA, data, code, NEON, and the final supernova.
+
+Use a high-end gaming PC as the primary authoring and playback target. Prioritize the intended Ultra visual experience. Do not automatically downgrade the artistic target simply because the experience may later be shown on another computer. However, include basic stability protections, a clear emergency way to disable heavy effects, and avoid knowingly causing a crash or data loss. Never promise a fixed FPS or universal 120 FPS.
+
+If performance information is shown, measure it from the actual running scene. A target of approximately 135,000 particles may be used for the Ultra cosmic scene when the implementation and hardware support it; do not force that count into every scene or claim it is running if it is not.
+
+======================================================================
+9. AUDIO, NARRATION, AND SUBTITLES
+======================================================================
+
+Audio style: HYBRID.
+- Opening universe: cinematic, mysterious, expansive, gradually rising.
+- Ancient worlds: atmospheric, organic, historical textures.
+- Programming: keyboard ASMR, subtle electronic pulse, restrained ambient.
+- Build: rising tension, system activation, precise UI sounds.
+- RUN / Singularity: deep bass, suction, whoosh, energy release.
+- NEON showcase: expansive, premium, futuristic ambient with rhythmic movement.
+- Finale: emotional orchestral/electronic hybrid, supernova impact, long resolving tail.
+
+Narrator:
+- Deep, calm, mysterious, cinematic.
+- Speak sparingly. Let visuals breathe.
+- Narration must be timed to the exact scene and translated naturally into the selected language.
+- Provide subtitles in the selected language.
+- Do not put English narration over a Vietnamese selection or vice versa unless the viewer explicitly chooses a bilingual mode later.
+
+Suggested English narration lines:
+- “Before creation, there was nothing.”
+- “From a single spark… an entire universe awakened.”
+- “Every universe begins with an idea. Every creation begins with a line of code.”
+- “Code is not merely written. It is composed.”
+- “This is not just a creation. This is NEON.”
+- “The universe is only the beginning.”
+
+Create accurate Vietnamese equivalents with natural phrasing rather than literal awkward translations.
+
+======================================================================
+10. ENGINEERING AND IMPLEMENTATION REQUIREMENTS
+======================================================================
+
+Preferred technologies where appropriate:
+- Three.js for real-time 3D scenes.
+- WebGL and GLSL for custom visual effects.
+- EffectComposer / RenderPass / UnrealBloomPass or equivalent post-processing.
+- OrbitControls or custom camera controls where appropriate.
+- GSAP or an equivalent animation timeline for carefully synchronized transitions.
+- HTML/CSS/JavaScript for real website structure and interaction.
+- Use modular architecture rather than a single unmaintainable block when the project can support it.
+
+Technical requirements:
+- Keep 3D effects integrated with the real website and actual interaction model.
+- Avoid covering the entire site with a non-interactive video.
+- Keep keyboard and pointer navigation functional.
+- Respect browser audio autoplay restrictions; begin audio after a user gesture.
+- Handle WebGL initialization failure gracefully.
+- Provide a clear way to exit cinematic mode and return to normal website navigation.
+- Avoid memory leaks: dispose geometries, materials, textures, render targets, and event listeners when scenes are destroyed.
+- Avoid uncontrolled creation of animation loops.
+- Pause or reduce unnecessary rendering when the page is not visible.
+- Keep essential website content available if a cinematic scene fails.
+- Provide accessible text labels and keyboard support for language selection and primary navigation.
+- Do not claim full accessibility without testing it.
+
+Do not sacrifice actual product function for spectacle. The website remains the product; the film is the presentation layer.
+
+======================================================================
+11. TESTING AND QUALITY ASSURANCE
+======================================================================
+
+Run real checks and report exact outcomes:
+- Load the original and modified website.
+- Check every navigation tab and section.
+- Check Design Studio workflows.
+- Check AI Workflow interactions.
+- Check Gallery.
+- Check Settings and language switching.
+- Check all 118 periodic-table elements and interactions.
+- Check buttons, dropdowns, modals, tooltips, and keyboard shortcuts.
+- Check the language gate and full-site translation in both languages.
+- Check the palm-mark visual sequence and portal transition.
+- Check Three.js/WebGL initialization.
+- Check shader compilation and console errors.
+- Check particle scenes and disposal/cleanup.
+- Check RUN / Singularity sequence and return path.
+- Check that the actual website remains usable after cinematic transitions.
+- Check audio start/stop and subtitle synchronization.
+- Check responsive layout at the intended presentation resolution.
+- Record real FPS/frame time and hardware/browser context only if actually measured.
+- Do not invent test results. Mark untested items clearly.
+
+Provide:
+1. A concise change log.
+2. A list of preserved original features.
+3. A list of new features implemented.
+4. A list of known limitations.
+5. Exact local run instructions.
+6. A short rehearsal checklist for the 20-minute presentation.
+
+======================================================================
+12. DELIVERABLES
+======================================================================
+
+Produce a coherent package, not just a concept description.
+
+Required deliverables:
+- The original source preserved untouched.
+- The upgraded runnable NEON CREATIVE STUDIO project.
+- The language gate and complete Vietnamese/English localization.
+- The 3D cinematic transitions and cosmic scenes.
+- The 20-minute film timeline / shot list.
+- Actual code/build/test evidence.
+- Audio and narration plan, with subtitle files if produced.
+- Dreamina outro reference plan and final-frame continuity instructions.
+- README with setup, run, controls, and known limitations.
+- A production log documenting what is real, simulated, composited, or still pending.
+
+If the available environment cannot render/export a complete 20-minute film, do not pretend that it has. Deliver the real website/project, a detailed production-ready timeline and shot list, and clearly identify which cinematic assets still need rendering or external production.
+
+======================================================================
+13. CREATIVE DIRECTOR'S FINAL RULES
+======================================================================
+
+1. Think at the scale of a feature-film universe, but execute with engineering discipline.
+2. Use all major creative ideas in this specification; sequence them intelligently instead of cramming every effect into every second.
+3. The opening and ending explore the whole cosmos, all eras, scales, civilizations, possible futures, and speculative dimensions.
+4. The middle two chapters connect that cosmic story to real programming and the real NEON website.
+5. The language choice is the viewer's first meaningful interaction and affects the entire experience.
+6. The palm mark and portal are a cinematic ritual, not biometric collection.
+7. Preserve the original website's features and content.
+8. Never fake source code, test results, performance metrics, or website functionality.
+9. Prefer real-time 3D for interactive website moments; use rendered cinematic assets only where appropriate and be honest about the distinction.
+10. Keep the final experience coherent, emotional, technically impressive, and memorable.
+
+The final audience should feel that they have travelled from the birth of the universe, through the history of life and civilization, into the act of programming, and finally into a living digital universe.
+
+The final message of the entire project:
+
+FROM NOTHING TO INFINITY.
+THE UNIVERSE IS ONLY THE BEGINNING.
+
+END OF MASTER PROMPT
