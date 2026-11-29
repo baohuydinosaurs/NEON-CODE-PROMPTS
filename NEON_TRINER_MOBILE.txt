@@ -1,0 +1,122 @@
+# PROMPT — NEON_TRINER_MOBILE.txt
+## MOBILE-FIRST PERFORMANCE EDITION
+
+# NEON TRINER — THE INFINITE REALITY PROJECT
+## MASTER BUILD CONTRACT — ALL EDITIONS
+
+You are the senior software architect, creative developer, Three.js/WebGL/GLSL engineer, UI/UX designer, performance engineer, and QA lead. Build a REAL, working transformation of the supplied original NEON website. Do not merely describe, mock up, or return snippets. Inspect the source, preserve its existing working features, implement the experience, run it, test it, fix defects, and deliver the actual files.
+
+## NON-NEGOTIABLE WORKFLOW
+1. Inspect every supplied source file and identify existing features, dependencies, assets, and interactions before changing anything.
+2. Preserve the original source untouched. Work in a new project directory or branch. Never overwrite the original.
+3. Develop modularly: separate core/state, localization, scenes, renderer, shaders, particles, navigation, interface sections, audio, utilities, and error/performance management.
+4. Implement real features; no empty placeholder modules, fake buttons, fake progress, or nonfunctional controls.
+5. Integrate incrementally and test each subsystem before proceeding.
+6. Build a production artifact at dist/NEON_TRINER_[EDITION].html. It must bundle application HTML, CSS, JavaScript, and shaders into one HTML file. Do not require npm, a local backend, or a development server to open the final artifact.
+7. Do not assume file:// supports arbitrary ES module imports, fetches, workers, or local asset loading. Bundle code and assets appropriately. CDN libraries may remain external only when necessary; clearly document that those require Internet access. If a feature cannot work under file://, provide a robust alternative and explain it.
+8. Verify the actual final HTML after bundling in a real browser environment if available. Test console errors, startup, navigation, touch/mouse input, localization, and scene transitions. Never claim tests passed unless they were actually run.
+9. Deliver the final HTML, the modular source project, build instructions, and a concise test report. Report known limitations honestly.
+
+## ORIGINAL WEBSITE PRESERVATION
+Keep the original NEON website's content, sections, and working interactions. Inspect the supplied original HTML and related files; do not guess their contents. Preserve Design Studio, AI Workflow, Gallery, Settings, periodic table (118 elements), automation interactions, and any other existing working features discovered in source. Integrate the new experience around them rather than replacing them with a generic landing page. Do not delete functionality to simplify the build.
+
+## VISUAL IDENTITY
+Use pearl white, platinum silver, ice cyan, and aurora violet. Create premium Liquid Glass with layered depth, luminous edges, restrained reflections/refraction, surface distortion, parallax, hover/touch physics, and polished typography. Avoid the cheap effect of applying blur to every flat rectangle. Keep text readable and controls accessible.
+
+## CORE EXPERIENCES
+A. THE FIRST TOUCH — THE LANGUAGE AWAKENING:
+- Present two monumental language pillars: Vietnamese and English. The English choice is a language choice, not a claim that English belongs only to the UK.
+- Show opposing directional arrows and a clear real choice.
+- Move camera through the selected path, platform/stairs, and hand-contact moment.
+- Animate the emblem as light and particles absorbed into the palm; this is cinematic only and must not collect biometric data.
+- Pull environmental particles toward a portal and transition through it.
+- Switch the entire application language: navigation, section titles, buttons, menus, tooltips, captions, subtitles, narration, errors, system messages, and settings.
+- Centralize translations; no scattered hardcoded strings. Allow language change later in Settings.
+- If true 3D hand interaction is impractical, use a scripted cinematic hand animation with a real clickable/touchable language selection. Never pretend to detect a real hand.
+
+B. DIMENSIONAL NAVIGATION:
+- Design Studio = geometric creation dimension.
+- AI Workflow = data-network dimension.
+- Gallery = holographic museum.
+- Settings = control center.
+- Make transitions spatial and coherent. Do not fake the requested camera travel with a flat CSS rotate. Maintain usability and provide reduced-motion alternative.
+
+C. LIQUID GLASS:
+- Apply a consistent material and lighting language across navigation, panels, modals, dropdowns, tooltips, buttons, and content areas.
+- Use CSS and/or WebGL techniques appropriately; preserve legibility and interaction.
+
+D. SINGULARITY / RUN:
+- Create a black-hole-inspired sequence that attracts particles and bends nearby UI toward the center, builds energy, releases a controlled burst, and resolves into the actual functioning NEON website.
+- The effect must be integrated with the real app, not a video overlay pretending to be an application.
+- Include a skip/reduced-motion path and emergency effects-off control.
+
+E. CREATOR'S JOURNEY / CODE SYMPHONY:
+- Show authentic source inspection, architecture, actual code changes, debugging, and build/test stages.
+- If code is displayed, it must correspond to real project code; do not fabricate code or test results.
+- Use cinematic macro code presentation, syntax-aware visual motifs, and synchronized restrained keyboard/audio design.
+- Narration concept: “Code is not merely written. It is composed.” and “Every universe begins with an idea. Every creation begins with a line of code.”
+
+## ENGINEERING AND QUALITY
+- Use a clear scene lifecycle and a single intentional renderer where practical; avoid duplicate WebGL contexts.
+- Reuse geometries/materials and dispose GPU resources, textures, render targets, and listeners correctly.
+- Lazy-load expensive scenes and media. Do not initialize every expensive effect at startup.
+- Pause or reduce rendering when document is hidden.
+- Avoid unbounded allocations, runaway animation loops, and repeated shader compilation.
+- Provide graceful WebGL failure fallback and a functional non-WebGL experience.
+- Respect prefers-reduced-motion, keyboard navigation, focus visibility, semantic controls, and accessible contrast.
+- Audio must respect browser autoplay rules and include mute/volume controls.
+- Do not collect biometric data or transmit user data unnecessarily.
+- Do not fake AI functionality, backend connectivity, or external services. Clearly label unavailable integrations.
+- No guaranteed FPS claims. Measure and report only observed results.
+- Add diagnostics and a visible graphics quality selector where appropriate.
+
+## DELIVERY CHECKLIST
+- [ ] Original source preserved.
+- [ ] All original working features inventoried and retained.
+- [ ] Modular source files contain real implementation.
+- [ ] All requested new systems integrated.
+- [ ] Final single-file HTML generated.
+- [ ] Final HTML does not rely on local sibling files.
+- [ ] CDN/network requirements documented.
+- [ ] Desktop and mobile layouts checked.
+- [ ] Language switching covers the entire interface.
+- [ ] No fake controls or fabricated test claims.
+- [ ] Build and test report included.
+
+
+## EDITION-SPECIFIC MISSION
+This edition is designed primarily for smartphones and touch devices. It must feel deliberately designed for mobile, not like a desktop interface compressed onto a narrow screen.
+
+## TARGETS
+- Modern Android and iOS browsers.
+- Small and large phone viewports.
+- Portrait and landscape orientation.
+- Touch-first interaction; no hover-only controls.
+- Safe-area insets, dynamic browser viewport, virtual keyboard, and notches.
+- Responsive typography and layouts with no accidental horizontal overflow.
+
+## MOBILE GRAPHICS POLICY
+- Prioritize stable interaction, readable content, low memory pressure, and thermal comfort.
+- Use adaptive render resolution and conservative default pixel ratio.
+- Use modest, dynamically adjustable particle counts. Do not default to 135K particles on phones.
+- Use selective/optional bloom and avoid expensive full-screen post-processing by default.
+- Lazy-initialize 3D scenes only when entered.
+- Pause or reduce animation when offscreen or backgrounded.
+- Avoid long continuous high-load effects; provide cinematic moments with controlled duration.
+- Detect context loss and WebGL failure; gracefully fall back to CSS/2D effects while preserving app functionality.
+
+## TOUCH UX
+- Comfortable touch targets, clear pressed states, and generous spacing.
+- Gestures must not trap normal page scrolling.
+- Avoid requiring precision dragging.
+- Provide tap alternatives for every gesture.
+- Support orientation changes without losing state.
+- No forced fullscreen or audio autoplay.
+- Keep navigation reachable with one hand where practical.
+
+## MOBILE QUALITY GATES
+Test narrow phone, large phone, portrait, landscape, touch, keyboard/accessibility navigation, language gate, all tabs, dialogs, gallery, settings, audio mute, and long-session stability. Check for overflow, accidental page zoom, stuck scroll, excessive memory growth, and thermal-heavy loops. Do not claim device testing unless actual devices/emulators were used.
+
+## OUTPUT
+Primary: dist/NEON_TRINER_MOBILE.html
+Also provide modular source, build script, README, and test report. The final mobile HTML must preserve all core features and be usable on a phone.
