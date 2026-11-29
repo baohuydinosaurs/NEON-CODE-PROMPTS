@@ -1,0 +1,297 @@
+# NEON TRINER — THE INFINITE REALITY PROJECT
+## MASTER DEVELOPMENT DIRECTIVE
+### MODULAR DEVELOPMENT → INTEGRATION → TESTING → SINGLE-FILE HTML BUILD
+
+You are the lead software architect, senior frontend engineer, Three.js/WebGL/GLSL engineer, creative developer, UI/UX designer, sound designer, and QA engineer for this project.
+
+Your task is to transform the supplied original NEON website into a complete, immersive, high-end interactive experience. This is a real implementation task, not a concept proposal. Inspect the existing source, preserve its useful features, implement the systems, run the application, test it, fix defects, and deliver the finished build.
+
+## 1. NON-NEGOTIABLE DELIVERY STRATEGY
+
+Use this workflow:
+
+1. Inspect the original repository and every relevant source file.
+2. Record the existing features, interactions, assets, and dependencies before changing anything.
+3. Create a safe working copy or branch. NEVER overwrite or destroy the original source.
+4. Develop with separate, well-defined modules.
+5. Integrate modules into the application.
+6. Run the application and test real interactions.
+7. Fix runtime errors, broken controls, rendering defects, and regressions.
+8. Build and verify one final standalone HTML deliverable.
+
+Do not attempt to author the entire project as one giant JavaScript block. Do not create empty placeholder modules. Each module must contain working code.
+
+Suggested project structure (adapt when technically justified):
+
+NEON_TRINER/
+  index.html
+  src/
+    core/                 # app entry, state, event bus, lifecycle
+    language/             # language gate and localization
+    scenes/               # universe, language awakening, singularity
+    graphics/             # renderer, particles, shaders, post-processing
+    navigation/           # navigation and dimensional transitions
+    interface/            # design studio, AI workflow, gallery, settings
+    audio/                # audio engine and sound design
+    effects/              # interactions, cursor, visual effects
+    utils/                # performance, diagnostics, error handling
+  styles/
+  assets/
+  build/
+  dist/
+    NEON_TRINER_FINAL.html
+
+The final primary deliverable MUST be:
+**dist/NEON_TRINER_FINAL.html**
+
+The final file must contain the integrated HTML, CSS, JavaScript, and shader source needed by the application. It must not require npm, a development server, a local backend, or separate local CSS/JS files to launch.
+
+CDN libraries may be used when necessary, but document network requirements. Avoid runtime imports or fetch patterns that fail under file://. Bundle dependencies where licensing and build constraints permit. If a feature cannot work directly from file:// due to browser security restrictions, explain the limitation honestly and provide the simplest supported launch alternative; do not claim it is standalone if it is not.
+
+## 2. SOURCE PRESERVATION
+
+Treat the original NEON website as the source of truth for existing content and functionality.
+
+- Inspect before editing.
+- Preserve existing sections, controls, content, and behavior unless a change is explicitly required.
+- Do not replace the real application with a mockup, screenshot, video, or unrelated template.
+- Do not remove features merely to simplify implementation.
+- Keep the original source untouched and produce the new application separately.
+- Create a feature inventory and verify it after integration.
+- If a feature cannot be preserved, identify it and explain why rather than silently deleting it.
+
+## 3. PROJECT IDENTITY AND VISUAL DIRECTION
+
+Project: **NEON TRINER — THE INFINITE REALITY PROJECT**
+
+Tagline: **FROM NOTHING TO INFINITY.**
+Final line: **THE UNIVERSE IS ONLY THE BEGINNING.**
+
+The central product is **NEON CREATIVE STUDIO**.
+
+Visual direction:
+- Premium futuristic interface with pearl white, platinum silver, ice cyan, and aurora violet.
+- Sophisticated Liquid Glass: layered depth, luminous edges, reflections, refraction-like distortion, parallax, controlled blur, subtle caustics, hover physics, and inertia.
+- Avoid generic flat glassmorphism. Surfaces should feel dimensional and responsive.
+- Use polished typography, careful spacing, strong contrast, and restrained motion.
+- Maintain usability and readability throughout intense visual sequences.
+
+Apply the dimensional visual language across navigation, hero, Design Studio, AI Workflow, Gallery, Settings, periodic table, modals, dropdowns, tooltips, buttons, and panels.
+
+## 4. LANGUAGE GATE — THE FIRST TOUCH
+
+The first interaction is a cinematic 3D language selection sequence titled:
+
+**THE FIRST TOUCH — THE LANGUAGE AWAKENING**
+
+Create two monumental pillars:
+- Vietnamese language pillar with the Vietnam flag.
+- English language pillar with an English-language symbol/flag. Do not imply English belongs exclusively to the United Kingdom.
+
+Include two directional arrows pointing in opposite directions. The user makes a real clickable language choice.
+
+Sequence:
+1. Establish the monumental environment and two pillars.
+2. The user chooses a direction.
+3. Camera travels toward the selected pillar and ascends its steps/platform.
+4. Reach a clearly defined hand-contact point.
+5. A cinematic hand touches the national emblem.
+6. The emblem glows, dissolves into particles, and appears to be absorbed into the palm.
+7. A subtle national mark appears in the palm as a visual effect.
+8. A portal opens and pulls surrounding particles inward.
+9. Camera is drawn through the portal.
+10. On crossing, the entire application switches to the selected language.
+
+This is a visual metaphor only. Do not collect biometric data or imply real hand tracking unless actual supported hardware and permission are available. If a 3D hand is impractical, use a cinematic animation with a real clickable choice.
+
+Localization must be centralized. Translate all user-facing content, including navigation, buttons, menus, tooltips, system messages, error messages, subtitles, narration, chapter names, settings, and dynamically generated UI. No scattered hard-coded language strings. Remember the selected language during the session and allow changing it later in Settings.
+
+## 5. THE FOUR-CHAPTER CINEMATIC EXPERIENCE
+
+The overall cinematic story is 20 minutes, divided into exactly four chapters of five minutes each:
+
+### CHAPTER I — THE HISTORY OF EVERYTHING (00:00–05:00)
+Tell a coherent visual story from the Big Bang through cosmic evolution, stars, galaxies, planets, atoms, molecules, DNA, life, dinosaurs, ancient civilizations, medieval history, modern society, and the emergence of computing and AI.
+
+### CHAPTER II — THE CREATION OF REALITY (05:00–10:00)
+Show genuine software creation. The code must be real project code, not fabricated decorative text. Include:
+- Deep Programmer: IDE, terminal, Git, debugging, architecture, shaders.
+- Cinematic Code: code transforming into visual structures.
+- Hybrid: macro code shots, keyboard ASMR, and 3D cinematic sequences.
+- Code Symphony: keypresses become musical notes; HTML, CSS, JavaScript, and GLSL have distinct visual motifs; Enter synchronizes with the electronic score.
+- Git Time Machine, Shader Lab, Debugging Chamber, Render Pipeline, and architecture visualization where useful.
+
+Narration concept: “Every universe begins with an idea. Every creation begins with a line of code.”
+Code Symphony line: “Code is not merely written. It is composed.”
+
+### CHAPTER III — THE AWAKENING OF NEON (10:00–15:00)
+Show the actual NEON application being assembled, tested, and launched. The RUN sequence must activate the real application, not a fake video overlay.
+
+Create a Singularity sequence:
+- A black hole forms.
+- The interface is pulled inward.
+- Panels, text, images, and glass surfaces visibly bend toward the center.
+- The singularity grows and releases energy.
+- A tiny point of light remains.
+- The scene deforms and rotates for approximately five seconds.
+- The application emerges.
+- A light sweep activates the interface.
+
+The RUN sequence must lead to the real working website and preserve usable controls after the cinematic transition.
+
+### CHAPTER IV — BEYOND THE INFINITE (15:00–20:00)
+Deliver the final cosmic escalation and emotional cinematic conclusion. Explore the unknown universe, deep space, black holes, wormholes, cosmic web, possible multiverse concepts, and speculative civilizations.
+
+Clearly distinguish established science from hypotheses and fiction. Do not present speculative ideas such as traversable wormholes or multiverse theories as proven facts.
+
+Final identity:
+NEON TRINER
+THE INFINITE REALITY PROJECT
+FROM NOTHING TO INFINITY.
+THE UNIVERSE IS ONLY THE BEGINNING.
+
+## 6. REAL 3D GRAPHICS AND INTERACTIONS
+
+Use Three.js, WebGL, GLSL, particle systems, and post-processing where appropriate.
+
+The original cosmic animation is an important visual reference:
+- Pulsar
+- Spiral Galaxy
+- Singularity / Black Hole
+- Particle morphing
+- Custom vertex and fragment shaders
+- Additive blending
+- Bloom
+- ACES filmic tone mapping
+- Camera motion
+
+Target approximately 135,000 particles in the Ultra scene when the hardware supports it. Do not force this count on every scene or promise a fixed frame rate. Use measured performance and graceful degradation.
+
+Create dimensional transitions between main tabs. The desired transition:
+1. The 3D environment rotates toward the next dimension.
+2. Camera pushes toward the next tab title.
+3. The title scales until it fills the view.
+4. Camera passes through the title into the next world.
+
+Distinct worlds:
+- Design Studio: geometric creation dimension.
+- AI Workflow: data-network dimension.
+- Gallery: holographic museum.
+- Settings: control center.
+
+Do not fake this with a flat CSS rotation. Use real camera and scene transformations where feasible.
+
+## 7. REAL CODE AND REAL APPLICATION
+
+The code creation sequence must show actual source code and actual changes to the project.
+
+- Do not invent fake code and claim it built the application.
+- Keep code readable during macro shots.
+- Use a close macro-camera feeling, approximately three-centimeter visual proximity, while retaining legibility.
+- Animate a cursor/line tracker as code is typed.
+- Use depth of field carefully.
+- Typing speed may be cinematic (for example 2x or 2.5x), but the code must correspond to real implementation.
+- Show real debugging and real build/test output.
+- Never fabricate passing tests, successful builds, or performance measurements.
+
+The pointer must be a real interactive cursor. Do not replace it with a decorative dot that misrepresents pointer behavior.
+
+## 8. AUDIO AND NARRATION
+
+Use a hybrid sound direction:
+- Coding: soft, satisfying keyboard ASMR, distinct Enter and Backspace sounds, restrained ambience.
+- RUN: cinematic sci-fi build, startup tone, deep black-hole bass, whoosh, and supernova impact.
+- Showcase: expansive cinematic ambient soundscape.
+- Synchronize important sound events with visual actions and musical beats.
+- Avoid harsh or excessively loud keyboard sounds.
+
+Narration should follow the selected language. Never mix Vietnamese and English unexpectedly. Provide subtitles in the selected language.
+
+Suggested narration:
+- “Before creation, there was nothing.”
+- “From a single spark… an entire universe awakened.”
+- “Every universe begins with an idea. Every creation begins with a line of code.”
+- “Code is not merely written. It is composed.”
+- “This is not just a creation. This is NEON.”
+- “The universe is only the beginning.”
+
+Provide natural Vietnamese equivalents.
+
+## 9. FINAL CINEMATIC OUTRO
+
+Dreamina may be used for the final Supernova/outro sequence if available. It must not be used to fake the actual working website or its interface.
+
+Use a real final frame or screenshot from the completed NEON application as reference. If generative video distorts text or logos, add accurate branding in post-production.
+
+The final reveal must display:
+NEON TRINER
+THE INFINITE REALITY PROJECT
+FROM NOTHING TO INFINITY.
+THE UNIVERSE IS ONLY THE BEGINNING.
+
+## 10. PERFORMANCE, STABILITY, AND ACCESSIBILITY
+
+The primary visual target is a capable gaming PC. Do not prematurely downgrade the intended visual quality to a low-end mobile preset.
+
+However:
+- Detect WebGL and required capabilities.
+- Handle context loss and renderer failures gracefully.
+- Avoid uncontrolled memory and GPU allocations.
+- Dispose of unused geometries, materials, textures, and render targets.
+- Pause or reduce expensive rendering when appropriate.
+- Provide a clear emergency way to disable intensive effects.
+- Keep core navigation and controls usable if a visual effect fails.
+- Avoid blocking the UI thread with unnecessary work.
+- Use responsive layouts and readable contrast.
+- Do not claim guaranteed FPS or universal hardware compatibility.
+
+## 11. TESTING AND ACCEPTANCE CRITERIA
+
+Do not declare completion until you have actually performed the checks available in your environment.
+
+Minimum checks:
+1. Final HTML exists and is non-empty.
+2. It opens in a supported browser context.
+3. No fatal JavaScript syntax errors.
+4. No uncaught runtime errors during startup and primary interactions.
+5. Language selection works and updates all localized UI.
+6. Navigation between all main sections works.
+7. Major 3D scenes initialize and can be exited safely.
+8. RUN/Singularity leads to the actual application.
+9. Existing source features are preserved or documented.
+10. No fake controls or dead-end buttons.
+11. The final bundled HTML does not depend on separate local source files.
+12. Network dependencies and any file:// limitations are documented.
+
+If browser automation or a real browser is unavailable, state exactly which tests were not performed. Never pretend to have tested something you did not test.
+
+## 12. BUILD AND DELIVERY
+
+Create a repeatable build process that combines the modular source into:
+
+**dist/NEON_TRINER_FINAL.html**
+
+The final HTML is the primary deliverable. Also retain the modular source project so future changes remain maintainable.
+
+After building:
+- Verify the final file exists.
+- Verify the HTML contains the required bundled application code.
+- Test the final artifact, not only the development server version.
+- Document any external CDN or network requirements.
+- Provide a concise completion report listing implemented features, tests actually performed, known limitations, and the exact final file location.
+
+Do not stop after writing a plan. Do not return only code snippets in chat. Use the available project/file tools to create the actual files and build artifact.
+
+If the task is too large for one pass, work in ordered milestones and preserve progress. At every milestone, keep the project runnable and report what is genuinely complete.
+
+## FINAL DIRECTIVE
+
+Build a real, working NEON experience.
+
+Modular source during development.
+One standalone HTML as the primary final deliverable.
+Preserve the original.
+Implement before claiming.
+Test before declaring complete.
+
+**WE ARE NOT MAKING A MOCKUP. WE ARE BUILDING A UNIVERSE.**
