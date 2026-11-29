@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b19">
+<title>NEON CODE — Premium Streamer Liquid Glass</title>
+
+<style>
+:root {
+  --cyan: #66f5ff;
+  --pink: #ff6bd6;
+  --purple: #a78bfa;
+  --gold: #ffdb8a;
+  --glass: rgba(15, 18, 39, .62);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: white;
+
+  background:
+    radial-gradient(ellipse at 18% 20%,
+      rgba(128,76,255,.25), transparent 38%),
+    radial-gradient(ellipse at 85% 75%,
+      rgba(0,211,238,.20), transparent 36%),
+    radial-gradient(ellipse at 70% 12%,
+      rgba(255,87,190,.15), transparent 30%),
+    linear-gradient(135deg,
+      #080a17, #14162c 55%, #080b19);
+}
+
+/* =================================
+   AMBIENT LIGHTS
+================================= */
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.light {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(85px);
+  opacity: .43;
+  animation: floatLight 13s ease-in-out infinite alternate;
+}
+
+.light.one {
+  width: 340px;
+  height: 340px;
+  background: #794cff;
+  top: 5%;
+  left: 7%;
+}
+
+.light.two {
+  width: 360px;
+  height: 360px;
+  background: #00c9e9;
+  bottom: 2%;
+  right: 7%;
+  animation-delay: -5s;
+}
+
+.light.three {
+  width: 230px;
+  height: 230px;
+  background: #d84da9;
+  top: 10%;
+  right: 24%;
+  animation-delay: -8s;
+}
+
+@keyframes floatLight {
+  from {
+    transform: translate(0,0) scale(1);
+  }
+  to {
+    transform: translate(50px,40px) scale(1.2);
+  }
+}
+
+/* =================================
+   MAIN STAGE
+================================= */
+
+.stage {
+  position: relative;
+  width: min(94vw, 1100px);
+  min-height: 650px;
+  display: grid;
+  place-items: center;
+  padding: 30px;
+}
+
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 7%;
+  border: 1px solid rgba(255,255,255,.055);
+  border-radius: 30px;
+
+  box-shadow:
+    inset 0 0 100px rgba(130,140,255,.04),
+    0 0 80px rgba(0,0,0,.16);
+}
+
+/* =================================
+   PREMIUM RGB BORDER
+================================= */
+
+.streamer {
+  position: relative;
+  width: 282px;
+  padding: 2px;
+
+  background: linear-gradient(
+    135deg,
+    var(--purple),
+    var(--cyan),
+    var(--pink),
+    var(--purple)
+  );
+
+  background-size: 300% 300%;
+  animation: rgbFlow 7s ease infinite;
+
+  box-shadow:
+    0 0 14px rgba(102,245,255,.38),
+    0 0 35px rgba(167,139,250,.25),
+    0 0 65px rgba(255,107,214,.15);
+
+  transition: transform .45s ease,
+              box-shadow .45s ease;
+}
+
+.streamer:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 0 20px rgba(102,245,255,.55),
+    0 0 48px rgba(167,139,250,.38),
+    0 0 80px rgba(255,107,214,.24);
+}
+
+@keyframes rgbFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* =================================
+   LIQUID GLASS BODY
+================================= */
+
+.glass {
+  position: relative;
+  min-height: 370px;
+
+  padding: 13px 13px 25px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.10),
+      rgba(255,255,255,.015) 40%,
+      rgba(70,90,180,.08)
+    ),
+    var(--glass);
+
+  backdrop-filter: blur(28px) saturate(170%);
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+
+  overflow: visible;
+}
+
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.18),
+      transparent 25%,
+      transparent 70%,
+      rgba(102,245,255,.10)
+    );
+}
+
+.glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255,255,255,.14);
+  pointer-events: none;
+}
+
+/* =================================
+   AVATAR IMAGE
+================================= */
+
+.avatar {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #20233d,
+    #090b17
+  );
+
+  border: 1px solid rgba(255,255,255,.22);
+
+  box-shadow:
+    0 5px 25px rgba(0,0,0,.25),
+    inset 0 0 25px rgba(255,255,255,.04);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  filter: grayscale(1) contrast(1.08);
+
+  transition:
+    transform .8s cubic-bezier(.2,.8,.2,1),
+    filter .6s ease;
+}
+
+.streamer:hover .avatar img {
+  transform: scale(1.045);
+  filter: grayscale(1) contrast(1.12);
+}
+
+.avatar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      130deg,
+      rgba(255,255,255,.13),
+      transparent 35%,
+      transparent 75%,
+      rgba(80,235,255,.09)
+    );
+}
+
+/* =================================
+   GOLD CROWN
+================================= */
+
+.crown {
+  position: absolute;
+  z-index: 5;
+
+  top: -24px;
+  right: -18px;
+
+  font-size: 46px;
+  line-height: 1;
+
+  color: var(--gold);
+  transform: rotate(120deg);
+
+  filter:
+    drop-shadow(0 0 5px rgba(255,215,120,.8))
+    drop-shadow(0 0 13px rgba(255,185,80,.35));
+
+  animation: crownGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes crownGlow {
+  from {
+    filter: drop-shadow(0 0 4px rgba(255,215,120,.6));
+  }
+
+  to {
+    filter:
+      drop-shadow(0 0 11px rgba(255,215,120,.95))
+      drop-shadow(0 0 20px rgba(255,185,80,.45));
+  }
+}
+
+/* =================================
+   USERNAME
+================================= */
+
+.username {
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+  padding: 20px 4px 5px;
+
+  font-size: 16px;
+  font-weight: 850;
+  letter-spacing: .17em;
+
+  color: transparent;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    var(--cyan),
+    #ffffff,
+    var(--pink),
+    #ffffff
+  );
+
+  background-size: 250% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  animation: textFlow 6s linear infinite;
+}
+
+@keyframes textFlow {
+  to {
+    background-position: 250% center;
+  }
+}
+
+/* =================================
+   GLASS REFLECTION
+================================= */
+
+.reflection {
+  position: absolute;
+  z-index: 3;
+
+  top: -30px;
+  left: -50px;
+
+  width: 85px;
+  height: 140%;
+
+  transform: rotate(25deg);
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.09),
+    transparent
+  );
+
+  filter: blur(10px);
+  pointer-events: none;
+
+  animation: reflectionMove 8s ease-in-out infinite;
+}
+
+@keyframes reflectionMove {
+  0%, 100% {
+    left: -50px;
+    opacity: 0;
+  }
+
+  35%, 65% {
+    opacity: .8;
+  }
+
+  85% {
+    left: 120%;
+    opacity: 0;
+  }
+}
+
+/* =================================
+   BOTTOM BRAND
+================================= */
+
+.brand-label {
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  right: 0;
+
+  text-align: center;
+
+  font-size: 10px;
+  letter-spacing: .35em;
+
+  color: rgba(226,231,255,.42);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+  .stage {
+    min-height: 480px;
+    padding: 18px;
+  }
+
+  .streamer {
+    width: min(72vw, 282px);
+  }
+
+  .glass {
+    min-height: 0;
+    padding: 12px 12px 23px;
+  }
+
+  .username {
+    padding-top: 18px;
+  }
+
+  .brand-label {
+    bottom: 12px;
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="light one"></div>
+  <div class="light two"></div>
+  <div class="light three"></div>
+</div>
+
+<main class="stage">
+
+  <section class="streamer">
+
+    <div class="glass">
+
+      <div class="reflection"></div>
+
+      <div class="avatar">
+        <img
+          src="https://raw.githubusercontent.com/baohuydinosaurs/ok/main/IMG_20261129_103727.jpg"
+          alt="NEON CODE — By BaoHuy"
+          onerror="this.alt='Không tải được ảnh đại diện'; this.style.opacity='.15';"
+        >
+      </div>
+
+      <div class="crown" aria-hidden="true">♛</div>
+
+      <div class="username">
+        By BaoHuy
+      </div>
+
+    </div>
+
+  </section>
+
+  <div class="brand-label">
+    NEON CODE · PREMIUM STREAMER
+  </div>
+
+</main>
+
+<script>
+/* Subtle pointer-based light movement */
+(() => {
+  const stage = document.querySelector(".stage");
+  const card = document.querySelector(".streamer");
+
+  if (!stage || !card) return;
+
+  let frame = 0;
+
+  stage.addEventListener("pointermove", (event) => {
+    if (frame) cancelAnimationFrame(frame);
+
+    frame = requestAnimationFrame(() => {
+      const rect = stage.getBoundingClientRect();
+
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+
+      card.style.setProperty(
+        "--pointer-x",
+        `${x * 100}%`
+      );
+
+      card.style.setProperty(
+        "--pointer-y",
+        `${y * 100}%`
+      );
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
